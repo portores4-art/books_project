@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --page: #f5f2ea;
+  --paper: #fffdf8;
+  --ink: #292d2a;
+  --muted: #737870;
+  --green: #42634f;
+  --green-dark: #334d3d;
+  --line: #e4dfd3;
+  --soft-green: #edf2ec;
+  --red: #9c5148;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+main {
+  max-width: 850px;
+  margin: 38px auto;
+  padding: 28px;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  color: #26372d;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.55;
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 7px rgb(48 45 36 / 4%);
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #cbcfc6;
+  border-radius: 5px;
+}
+
+input,
+select {
+  width: 100%;
+  margin: 6px 0 13px;
+  background: #fff;
+  color: var(--ink);
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #a8b9aa;
+  border-color: var(--green);
+}
+
+button {
+  cursor: pointer;
+  background: var(--green);
+  color: white;
+  border: none;
+  margin: 4px 6px 4px 0;
+  transition: background-color 0.15s ease;
+}
+
+button:hover {
+  background: var(--green-dark);
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+button.secondary {
+  background: #777d76;
+}
+
+button.danger {
+  background: var(--red);
+}
+
+form {
+  max-width: 520px;
+}
+
+label {
+  display: block;
+  margin-top: 4px;
+  color: #484f49;
+}
+
+.book {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.book:last-child {
+  border-bottom: none;
+}
+
+.book-details {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-links {
+  margin: 18px 0;
+}
+
+.category-list {
+  padding-left: 22px;
+  line-height: 1.9;
+}
+
+small,
+.muted {
+  color: var(--muted);
+}
+
+.message {
+  padding: 11px 13px;
+  background: var(--soft-green);
+  border: 1px solid #d6e1d4;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 16px auto;
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .panel {
+    padding: 17px;
+  }
+}

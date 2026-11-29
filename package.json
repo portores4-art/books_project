@@ -1,0 +1,29 @@
+{
+  "name": "books-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "tusk:init": "tusk init",
+    "migrate": "tusk up",
+    "migrate:status": "tusk status"
+  },
+  "dependencies": {
+    "@bydey/tusk": "^1.0.0",
+    "better-auth": "^1.7.28",
+    "next": "^15.5.6",
+    "pg": "^8.23.1",
+    "postgres": "^4.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "typescript": "^5.8.3"
+  }
+}
